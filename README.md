@@ -1,6 +1,6 @@
-# Wikipedia Stream Analytics
+# Wikimedia Stream Analytics
 
-An end-to-end big-data pipeline over the **live Wikimedia edit stream**. A Java producer pushes every edit made on any Wikimedia project into **Kafka**. A consumer writes the edits to CSV, and **Apache Spark** runs batch analytics (Spark SQL + MLlib) and **Structured Streaming** on top of them.
+An end-to-end big-data pipeline over the **live Wikimedia edit stream**. The stream covers every Wikimedia project: Wikipedia in all languages, Wikidata, Commons, Wiktionary and more. A Java producer pushes every edit into **Kafka**. A consumer writes the edits to CSV, and **Apache Spark** runs batch analytics (Spark SQL + MLlib) and **Structured Streaming** on top of them.
 
 ```
 stream.wikimedia.org (SSE)
