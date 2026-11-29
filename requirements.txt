@@ -1,0 +1,10 @@
+pyspark==4.0.1
+pandas
+numpy
+matplotlib
+scikit-learn
+scipy
+python-pptx
+requests
+jupyter
+nbconvert
